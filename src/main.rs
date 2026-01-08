@@ -5,6 +5,11 @@ mod strings;
 mod tuples;
 mod arrays;
 mod vectors;
+mod conditionals;
+mod flows;
+mod function;
+mod structs;
+mod enums;
 
 fn main() {
     // print::run();
@@ -13,5 +18,10 @@ fn main() {
     // strings::run();
     // tuples::run();
     // arrays::run();
-    vectors::run();
+    // vectors::run();
+    // conditionals::run();
+    // flows::run();
+    // function::run();
+    // structs::run();
+    enums::run();
 }
