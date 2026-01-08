@@ -10,6 +10,7 @@ mod flows;
 mod function;
 mod structs;
 mod enums;
+mod cli;
 
 fn main() {
     // print::run();
@@ -23,5 +24,6 @@ fn main() {
     // flows::run();
     // function::run();
     // structs::run();
-    enums::run();
+    // enums::run();
+    cli::run();
 }
