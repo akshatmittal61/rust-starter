@@ -1,4 +1,4 @@
 pub fn run() {
-    // Prunt to console
-    println!("Hello, World");
+    // Print to console
+    println!(1);
 }
